@@ -213,8 +213,14 @@ A média do score foi 0.8 mas as duas métricas comentadas mostraram valores men
 
 #### 4.2 Segunda Iteração
 Com base à primiera versão do prompt, se fizeram ajustes na formatação do output e
-incluiram-se fatos tecnicos e suggestões de implementação. Com esses ajustes o prompt
-atingiu uma média geral de 0.86, e todas as métricas superaram a base de 0.8
+incluiram-se fatos tecnicos e sugestões de implementação. Com esses ajustes o prompt
+atingiu uma média geral de 0.86, e todas as métricas superaram a base de 0.8.
+
+#### 4.3 Terceira Iteração
+Fizeram-se ajustes na segunda versão visando a eliminação das sugestões de implemtação, considerando que vão de encontro com os
+princípios aceitados no tangente a elaboração de User Stories nas metodologias Agile, porquanto somente devem-se incluir o papel,
+a ação, e o porque, mais criterios de aceitação, mas não nenhuma indicação de implementação. Com essas modificações o média geral
+atingiu 0.83 e todas as métricas estiveram igualmente acima de 0.8.
 
 ### 5. Testes de Validação
 
