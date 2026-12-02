@@ -200,6 +200,22 @@ MÉDIA das 5 métricas >= 0.8
 
 IMPORTANTE: TODAS as 5 métricas devem estar >= 0.8, não apenas a média!
 
+#### 4.1 Primeira Iteração
+
+O primieira técnica de prompt utilizada pra otimizar a geração de user stories em função
+aos reportes de bugs, foi Skeleton of Thought + Role + Few shots.
+Inicialmente se define o Role e um objetivo, a continuação se descreve a quais os principais objetos que devem-se identificar na mensagem do usuário.
+Posteriormente, acrescentaram-se exemplos corretos e incorretos de user stories criados a partir de reportes de bugs.
+Finalmente, logo de inspecionar o dataset de prova, se identificou a necessidade de inserir critérios de aceitação.
+Os resultados mostrados pelos experimentos de availiação apresentaram evidência em 
+relação à necessidade de trabalhar Clarity e F1 Score. 
+A média do score foi 0.8 mas as duas métricas comentadas mostraram valores menores a 0.7
+
+#### 4.2 Segunda Iteração
+Com base à primiera versão do prompt, se fizeram ajustes na formatação do output e
+incluiram-se fatos tecnicos e suggestões de implementação. Com esses ajustes o prompt
+atingiu uma média geral de 0.86, e todas as métricas superaram a base de 0.8
+
 ### 5. Testes de Validação
 
 O que você deve fazer: Edite o arquivo tests/test_prompts.py e implemente, no mínimo, os 6 testes abaixo usando pytest:
