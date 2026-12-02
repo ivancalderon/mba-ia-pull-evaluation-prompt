@@ -23,6 +23,7 @@ wheels/
 # Virtual Environment
 venv/
 env/
+.venv/
 ENV/
 
 # Environment variables
@@ -48,3 +49,6 @@ ENV/
 screenshots/
 results/
 .claude/
+
+prompts/bug_to_user_story_v1_copy.yml
+prompts/bug_to_user_story_testes.yml
