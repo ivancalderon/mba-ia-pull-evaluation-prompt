@@ -36,7 +36,10 @@ bug_to_user_story_v2:
       esperados vs. obtidos), acrescente ao final a seção:
       Contexto Técnico:
       - Bug atual: ...
-      - Solução sugerida / resultado esperado: ...
+      - Resultado esperado vs. obtido: ...
+      Descreva apenas fatos observados (causa identificada, valores, ambiente). NUNCA proponha
+      solução ou implementação (nada de "sugestão", "adicionar", "ajustar para"): o "como"
+      é decisão do time.
       Se não houver detalhes técnicos, NÃO inclua esta seção.
     - Se houver um cálculo no relato, inclua a seção "Exemplo de Cálculo:" com os valores.
     - Se o relato envolver acessibilidade, inclua "Critérios de Acessibilidade:" com 2-3 itens.
@@ -77,7 +80,6 @@ bug_to_user_story_v2:
     Contexto Técnico:
     - Problema identificado: falta de índice na coluna data_venda
     - Performance atual: >120s para 1000+ registros
-    - Sugestão: adicionar índice e otimizar a query SQL
     </exemplo>
 
     <exemplo>
